@@ -20,6 +20,7 @@ A loosely organized list of things I love and go out of my way to recommend.
 <!-- keep-sorted start -->
 
 - [bottom](https://github.com/ClementTsang/bottom): Quite possibly the greatest system monitor ever written.
+- [carapace](https://carapace.sh/): Bridges completions written for one shell to another. Game changer for nushell.
 - [delta](https://github.com/dandavison/delta): The fanciest git diff viewer you'll ever find.
 - [doggo](https://github.com/mr-karan/doggo/): An alternative to `dig` that's so good, you'll want to use it.
 - [fd](https://github.com/sharkdp/fd): A `find` replacement with a great command line interface. It's significantly faster and easier to use.
