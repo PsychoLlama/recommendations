@@ -72,6 +72,7 @@ A loosely organized list of things I love and go out of my way to recommend.
 <!-- keep-sorted start -->
 
 - [Bitwarden](https://bitwarden.com/): Not technically just a browser extension. This password manager is open source, self-hostable, and has official clients for about every platform, including command line.
+- [Tabliss](https://github.com/joelshepherd/tabliss): A New Tab page that looks nice and doesn't steal attention.
 - [Vimium](https://github.com/philc/vimium): Vim keybindings for navigating the web. It works surprisingly well.
 - [uBlock Origin](https://ublockorigin.com/): Best-in-class ad blocker.
 
