@@ -62,8 +62,8 @@ A loosely organized list of things I love and go out of my way to recommend.
 <!-- keep-sorted start -->
 
 - [Fontsource](https://fontsource.org/): Import and manage fonts as normal npm packages. Carries advantages over doing it manually or loading from a CDN.
-- [Gatsby](https://www.gatsbyjs.com/): React framework that adds invaluable compile-time tooling without complete lock-in.
 - [Iconify](https://iconify.design/): Collection of popular icon libraries available as components or raw SVGs.
+- [SolidStart](https://start.solidjs.com/): Modern React alternative that's smaller, faster, and better designed.
 - [Vanilla Extract](https://vanilla-extract.style/): Use TypeScript to define your CSS and compile it all away. Add LSP features for your style and you won't go back.
 
 <!-- keep-sorted end -->
