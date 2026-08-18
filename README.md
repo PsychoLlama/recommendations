@@ -43,7 +43,6 @@ A loosely organized list of things I love and go out of my way to recommend.
 <!-- keep-sorted start -->
 
 - [alternaut.nvim](https://github.com/PsychoLlama/alternaut.nvim) (author): Jump between source and alternate files (tests, styles, templates, headers).
-- [codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim): Chat interface supporting multiple LLM backends and tool use.
 - [conform.nvim](https://github.com/stevearc/conform.nvim/): General purpose formatter supporting everything you didn't know you had to have.
 - [gitlinker.nvim](https://github.com/ruifm/gitlinker.nvim): Share web permalinks to files and lines of code.
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim/): Deep git integration with hunk and blame support. Better than fugitive for most tasks.
@@ -86,7 +85,7 @@ All references are open source and available on [F-Droid](https://f-droid.org/).
 
 - [Aegis](https://getaegis.app/): Hands-down the best 2FA app of the 12 realms.
 - [AntennaPod](https://antennapod.org/): A beautiful and feature-filled podcast client.
-- [NewPipe](https://github.com/TeamNewPipe/NewPipe): YouTube client with download capabilities and a snazzy ad-free interface. And it supports PeerTube!
+- [NewPipe](https://github.com/TeamNewPipe/NewPipe): YouTube client with download capabilities and a snazzy ad-free interface.
 - [Olauncher](https://github.com/tanujnotes/Olauncher): A minimal launcher with heavy emphasis on search.
 
 <!-- keep-sorted end -->
