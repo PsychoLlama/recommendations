@@ -216,6 +216,7 @@ All references are open source and available on [F-Droid](https://f-droid.org/).
 
 <!-- keep-sorted start -->
 
+- [An Immense World (Ed Yong)](https://www.goodreads.com/book/show/59575939-an-immense-world): Weird ways different species perceive and experience their environment.
 - [Anything You Want (Derek Sivers)](https://www.goodreads.com/book/show/11878168-anything-you-want): Short and to the point. Presents an unusual approach to running a business.
 - [Designing Data-Intensive Applications (Martin Kleppmann)](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications): A high-level tour of tools and approaches for system design.
 - [The Code Book (Simon Singh)](https://www.goodreads.com/book/show/17994.The_Code_Book): Follows the practice and evolution of cryptography from ancient Egypt all the way to the speculative future.
