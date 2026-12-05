@@ -9,6 +9,7 @@ A loosely organized list of things I love and go out of my way to recommend.
 - [home-manager](https://github.com/nix-community/home-manager): User configuration layer built on the NixOS module system. Makes your configs portable and identical across Linux distros, macOS, and WSL.
 - [nix-darwin](https://github.com/nix-darwin/nix-darwin): Manages the macOS host as though it's a NixOS system. (You'd still use Home Manager for everything cross-platform.)
 - [colmena](https://github.com/zhaofengli/colmena): Remote deployment tool built for NixOS. Ideal for managing pet servers such as home labs.
+- [agenix](https://github.com/ryantm/agenix): Declarative secrets management. It's simple and plays beautifully with Nix's paradigm.
 - [nix-direnv](https://github.com/nix-community/nix-direnv): Integrates with `direnv` to automatically load development environments when you `cd` into a project.
 - [noogle](https://noogle.dev/): Search engine for the Nix language. Invaluable for discovering `lib` functions.
 - [nix-output-monitor](https://github.com/maralorn/nix-output-monitor): What's nix building right now? Why? Nom answers, and does it with style.
